@@ -1,4 +1,4 @@
-## `__dunder__`
+## 02. `__dunder__`
 
 **Dunder methods** are special methods in Python that connect built-in Python operations and syntax to the behavior of your objects.
 
