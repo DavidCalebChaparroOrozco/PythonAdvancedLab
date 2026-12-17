@@ -1,4 +1,4 @@
-# Tuples & Unpacking in Depth
+# 08. Tuples & Unpacking in Depth
 
 This document covers the dual nature of Python tuples (immutable lists vs. structural records), hashability boundaries, and advanced sequence unpacking patterns.
 
