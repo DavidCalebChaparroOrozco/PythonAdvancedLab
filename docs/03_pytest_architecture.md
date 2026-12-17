@@ -1,4 +1,4 @@
-# Pytest: The First Test — `assert`, Discovery, and Introspection
+# 03. Pytest: The First Test — `assert`, Discovery, and Introspection
 
 ## What is an automated test?
 
