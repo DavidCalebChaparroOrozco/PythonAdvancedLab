@@ -109,7 +109,6 @@ While `if-elif-else` typically evaluates Boolean conditions,
 
 ---
 
-markdown
 ## First example: the status of a request
 
 ```python
