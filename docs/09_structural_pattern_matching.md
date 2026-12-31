@@ -251,4 +251,3 @@ match value:
   - **Plain variable names** capture the matched value and bind it to that variable, potentially overwriting its previous value.
 
   > **Note:** To match against the value of an existing variable rather than capture a new value, you must reference it through a qualified name (e.g., `Status.OK` or `config.target`).
-  
